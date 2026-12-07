@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "landing/index.html"
+        ],
+        "createdAt": "2026-12-07T08:25:12.168Z",
+        "reason": "Required by the user's pasted design brief (single gradient hero phrase, one hero/CTA glow, mono eyebrow); revisit when user picks references"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "landing/index.html"
+        ],
+        "createdAt": "2026-12-07T08:25:12.678Z",
+        "reason": "Required by the user's pasted design brief (single gradient hero phrase, one hero/CTA glow, mono eyebrow); revisit when user picks references"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "landing/index.html"
+        ],
+        "createdAt": "2026-12-07T08:25:13.244Z",
+        "reason": "Required by the user's pasted design brief (single gradient hero phrase, one hero/CTA glow, mono eyebrow); revisit when user picks references"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "landing/styles.css"
+        ],
+        "createdAt": "2026-12-07T08:25:13.792Z",
+        "reason": "Required by the user's pasted design brief: one gradient phrase in hero"
+      }
+    ]
+  }
+}

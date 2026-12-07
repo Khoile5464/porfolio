@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="g" cx="30%" cy="20%" r="90%">
+      <stop offset="0" stop-color="#2a2150"/>
+      <stop offset="1" stop-color="#0B0D12"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#9D7BFF" stroke-opacity=".45" stroke-width="1.5"/>
+  <!-- "k" drawn as strokes so it does not depend on installed fonts -->
+  <path d="M22 14v36M22 36l16-14M27 31l13 19" fill="none" stroke="#E8EAF0" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="42" y="45" width="10" height="5" rx="1.5" fill="#9D7BFF"/>
+</svg>
